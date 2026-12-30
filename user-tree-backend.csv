@@ -1,0 +1,2396 @@
+"language","event_timestamp","true_progress"
+"en<-tr","2025-06-10T14:29:52Z","course_credit_record {
+  path_credits_since_last_lesson {
+    type: ""LEVEL_REVIEW""
+    timestamp {
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""UNIT_REVIEW""
+    timestamp {
+    }
+  }
+  lesson_credits {
+    lesson_credits_by_tree_id {
+      key: ""3e16839d1fc7921474624b73dc8ae43c""
+      value {
+        deepest_earned_credit_by_crown_level {
+          key: 0
+          value {
+            skill_id: ""723ae1a7406c454129c2a563e908d2b0""
+            lesson_number: 5
+          }
+        }
+        deepest_earned_credit_by_crown_level {
+          key: 1
+          value {
+            skill_id: ""723ae1a7406c454129c2a563e908d2b0""
+            lesson_number: 5
+          }
+        }
+      }
+    }
+  }
+  legendary_credits {
+    lessons {
+    }
+    practice {
+    }
+    stories {
+    }
+    crownLevelsLegendarizedByLessonIndex {
+    }
+    practiceIndicesLegendarizedByLessonIndex {
+    }
+  }
+  stories_credits {
+  }
+  resurrect_review_node_credits {
+  }
+}
+post_course_credit_record {
+  last_recorded_daily_refresh_position {
+    expires_at {
+      seconds: 1749589200
+    }
+  }
+}
+placement_test_progress {
+  took_placement_test {
+    value: true
+  }
+}
+user_activity_metadata {
+  last_recorded_path_position {
+    unit_index_optional {
+      value: 305
+    }
+    section_index_optional {
+      value: 8
+    }
+  }
+  last_recorded_tree_id: ""3e16839d1fc7921474624b73dc8ae43c""
+  last_lesson_session_tree_id: ""3e16839d1fc7921474624b73dc8ae43c""
+  last_updated {
+    seconds: 1749565792
+  }
+}
+"
+"es<-en","2026-03-23T18:36:45Z","course_credit_record {
+  path_credits_since_last_lesson {
+    type: ""LEVEL_REVIEW""
+    timestamp {
+      seconds: 1758805965
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""CHEST""
+    timestamp {
+      seconds: 1758805971
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772613439
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1773437498
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""UNIT_REVIEW""
+    timestamp {
+      seconds: 1774291004
+    }
+  }
+  lesson_credits {
+    lesson_credits_by_tree_id {
+      key: ""209338530709d160ba0049addfd664ee""
+      value {
+        deepest_earned_credit_by_crown_level {
+          key: 0
+          value {
+            skill_id: ""3b30749ae4846333bc559fbd065ce19c""
+            lesson_number: 1
+          }
+        }
+        deepest_earned_credit_by_crown_level {
+          key: 1
+          value {
+            skill_id: ""3b30749ae4846333bc559fbd065ce19c""
+            lesson_number: 3
+          }
+        }
+      }
+    }
+  }
+  legendary_credits {
+    lessons {
+      crown_levels {
+        key: ""3b30749ae4846333bc559fbd065ce19c""
+        value {
+          values: 0
+        }
+      }
+    }
+    practice {
+    }
+    stories {
+    }
+    crownLevelsLegendarizedByLessonIndex {
+    }
+    practiceIndicesLegendarizedByLessonIndex {
+    }
+  }
+  stories_credits {
+  }
+  resurrect_review_node_credits {
+  }
+}
+post_course_credit_record {
+}
+placement_test_progress {
+  took_placement_test {
+  }
+}
+user_activity_metadata {
+  last_recorded_path_position {
+    unit_index_optional {
+      value: 1
+    }
+    section_index_optional {
+    }
+    relative_unit_index_optional {
+      value: 1
+    }
+    section_type: LEARNING
+  }
+  last_recorded_tree_id: ""209338530709d160ba0049addfd664ee""
+  last_lesson_session_tree_id: ""209338530709d160ba0049addfd664ee""
+  last_updated {
+    seconds: 1774291005
+  }
+}
+"
+"nl-NL<-en","2026-05-24T20:46:09Z","course_credit_record {
+  lesson_credits {
+    lesson_credits_by_tree_id {
+      key: ""fd088b4b820599d30ccce4184ddfba27""
+      value {
+        deepest_earned_credit_by_crown_level {
+          key: 0
+          value {
+            skill_id: ""36bad985a7667ceac680cbc037350481""
+            lesson_number: 1
+          }
+        }
+      }
+    }
+  }
+  legendary_credits {
+    lessons {
+    }
+    practice {
+    }
+    stories {
+    }
+    crownLevelsLegendarizedByLessonIndex {
+    }
+    practiceIndicesLegendarizedByLessonIndex {
+    }
+  }
+  stories_credits {
+  }
+  resurrect_review_node_credits {
+  }
+}
+post_course_credit_record {
+}
+placement_test_progress {
+  took_placement_test {
+  }
+}
+user_activity_metadata {
+  last_recorded_path_position {
+    finished_sessions: 1
+    unit_index_optional {
+    }
+    section_index_optional {
+    }
+    relative_unit_index_optional {
+    }
+    section_type: LEARNING
+  }
+  last_recorded_tree_id: ""fd088b4b820599d30ccce4184ddfba27""
+  last_lesson_session_tree_id: ""fd088b4b820599d30ccce4184ddfba27""
+  last_updated {
+    seconds: 1779655569
+  }
+}
+"
+"sv<-en","2026-11-24T16:24:47Z","course_credit_record {
+  path_credits_since_last_lesson {
+    type: ""LEVEL_REVIEW""
+    timestamp {
+      seconds: 1772042930
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772096286
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772393021
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772477233
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772532540
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""PRACTICE""
+    timestamp {
+      seconds: 1772532725
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""CHEST""
+    timestamp {
+      seconds: 1772532742
+    }
+  }
+  path_credits_since_last_lesson {
+    type: ""UNIT_REVIEW""
+    timestamp {
+      seconds: 1772532920
+    }
+  }
+  lesson_credits {
+    lesson_credits_by_tree_id {
+      key: ""8b7896c449de594b34bef7c3db24f026""
+      value {
+        deepest_earned_credit_by_crown_level {
+          key: 0
+          value {
+            skill_id: ""564d02cb1061a978600a03590349eb83""
+            lesson_number: 3
+          }
+        }
+        deepest_earned_credit_by_crown_level {
+          key: 1
+          value {
+            skill_id: ""564d02cb1061a978600a03590349eb83""
+            lesson_number: 3
+          }
+        }
+      }
+    }
+  }
+  legendary_credits {
+    lessons {
+      crown_levels {
+        key: ""011e783dbc3af3afc23e25d4436d1235""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""0af105aee738a0583966cb040af8d038""
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""14e093617025803d46762d6a7dab7e90""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""199d2823f313b37e189cd2f9fc7bca5c""
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""2cd85ee7d2ef2cd3c9b21259c49b83d8""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""4cdf66d04a44004aecd9a1acac8419d0""
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""50eeac919dbfe924fb228f37de572255""
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""522726c803991ca5b64853d21f742c32""
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""6ba3642e8d36110450a26fab7d8e5e92""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""73708af51a5cef2080bc4971d24af3d3""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""7a82fd01dfa4dc3f791dc6892980d6a5""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""80b7c999bd48ab65903cf429f7756c5b""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""8cb68ef2cbd5d18b21cd7cf1954a5d2b""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""8ee340531fa4f7af1123fc36181c77b8""
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""9db22949f6248328f2f0f90f05f66401""
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""a5274609733e9265c242fd8750b9193f""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""af63d39a98f1512f2ca316ca73285fd5""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""b2e2d1a76da2b6d9c607566d3626f01d""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""ba37c3d69e360a89653ac20bc4b1148f""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""c11a9fee147c25cecaf452cf67308f61""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""c4eee6e1dc57c72a00ef1348e781e301""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""d079cb66dd325f35af31908f4a691e18""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""d1b096a43bae54f10aac00365d131f8b""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""d69eac3f8911b5d9d6c22a9beee99ea5""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""db25ddab6414214a4a4ae789f76c5868""
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""e5cb7541b862bc01f9f82b931add166f""
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""e7efcca850d6eb5b7f793438ca4af45f""
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: ""f544e6180c499ea525801f0259b1da10""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""f84efde963696b574249952620d8e3f1""
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: ""fd0a9de9539672d214bd07be0b1c3887""
+        value {
+          values: 0
+        }
+      }
+    }
+    practice {
+      practice_level_indices_within_unit {
+        key: 0
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 1
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 2
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 3
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 4
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 5
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 6
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 7
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 8
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 9
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 10
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 11
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 12
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 16
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 17
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 18
+        value {
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 19
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 20
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 22
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 28
+        value {
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 30
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 32
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 33
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices_within_unit {
+        key: 34
+        value {
+          values: 0
+        }
+      }
+    }
+    stories {
+    }
+    unitIndices: 0
+    unitIndices: 1
+    unitIndices: 2
+    unitIndices: 8
+    unitIndices: 3
+    unitIndices: 4
+    unitIndices: 5
+    unitIndices: 6
+    unitIndices: 7
+    unitIndices: 16
+    unitIndices: 17
+    unitIndices: 18
+    unitIndices: 22
+    unitIndices: 28
+    unitIndices: 19
+    crownLevelsLegendarizedByLessonIndex {
+      crown_levels {
+        key: 0
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 1
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 2
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 3
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 4
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 5
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 6
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 7
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 8
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 9
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 10
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 11
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 12
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 13
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 14
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 15
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 16
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 17
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 18
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 19
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 20
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 21
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 22
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 23
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 24
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 25
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 26
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 27
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 28
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 29
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 30
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 31
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 32
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 33
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 34
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 35
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 36
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 37
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 38
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 39
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 40
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 41
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 42
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 43
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 48
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 72
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 73
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 74
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 75
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 76
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 77
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 78
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 79
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 80
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 81
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 82
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 83
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 84
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 85
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 86
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 87
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 88
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 89
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 90
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 91
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 92
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 93
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 94
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 95
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 96
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 97
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 98
+        value {
+          values: 2
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 99
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 100
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 101
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 102
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 107
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 108
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 109
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 110
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 111
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 112
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 113
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 114
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 115
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 121
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 122
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 123
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 124
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 125
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 126
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 127
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 128
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 129
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 130
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 131
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 132
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 133
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 134
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 135
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 136
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 137
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 138
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 139
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 144
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 145
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 146
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 147
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 148
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 149
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 150
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 151
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 152
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 153
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 158
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 159
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 160
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 161
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 162
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 174
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 175
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 176
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 177
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 178
+        value {
+          values: 1
+        }
+      }
+      crown_levels {
+        key: 231
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 232
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 233
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 234
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 254
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 255
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 256
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 257
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 258
+        value {
+          values: 0
+        }
+      }
+      crown_levels {
+        key: 297
+        value {
+          values: 0
+        }
+      }
+    }
+    practiceIndicesLegendarizedByLessonIndex {
+      practice_level_indices {
+        key: 0
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 1
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 2
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 3
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 4
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 5
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 6
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 7
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 8
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 9
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 10
+        value {
+          values: 1
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 11
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 12
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 13
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 14
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 15
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 16
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 17
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 18
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 19
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 20
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 21
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 22
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 23
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 24
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 25
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 26
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 27
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 28
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 29
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 30
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 31
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 32
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 33
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 34
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 35
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 36
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 37
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 38
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 39
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 40
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 41
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 42
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 43
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 44
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 45
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 46
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 47
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 48
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 49
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 50
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 51
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 52
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 53
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 54
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 55
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 56
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 57
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 72
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 73
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 74
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 75
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 76
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 77
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 78
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 79
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 80
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 81
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 82
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 83
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 84
+        value {
+          values: 0
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 85
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 86
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 87
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 94
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 95
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 96
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 97
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 98
+        value {
+          values: 1
+        }
+      }
+      practice_level_indices {
+        key: 121
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 122
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 123
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 124
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 125
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 126
+        value {
+        }
+      }
+      practice_level_indices {
+        key: 131
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 132
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 133
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 134
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 140
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 141
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 142
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 143
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 144
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 145
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 146
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 147
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 148
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 149
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 150
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 151
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 152
+        value {
+          values: 0
+        }
+      }
+      practice_level_indices {
+        key: 153
+        value {
+          values: 0
+        }
+      }
+    }
+    allContentLegendarizedLessonIndices: 0
+    allContentLegendarizedLessonIndices: 1
+    allContentLegendarizedLessonIndices: 2
+    allContentLegendarizedLessonIndices: 3
+    allContentLegendarizedLessonIndices: 4
+    allContentLegendarizedLessonIndices: 5
+    allContentLegendarizedLessonIndices: 6
+    allContentLegendarizedLessonIndices: 7
+    allContentLegendarizedLessonIndices: 8
+    allContentLegendarizedLessonIndices: 9
+    allContentLegendarizedLessonIndices: 10
+    allContentLegendarizedLessonIndices: 34
+    allContentLegendarizedLessonIndices: 35
+    allContentLegendarizedLessonIndices: 36
+    allContentLegendarizedLessonIndices: 37
+    allContentLegendarizedLessonIndices: 38
+    allContentLegendarizedLessonIndices: 11
+    allContentLegendarizedLessonIndices: 12
+    allContentLegendarizedLessonIndices: 13
+    allContentLegendarizedLessonIndices: 14
+    allContentLegendarizedLessonIndices: 15
+    allContentLegendarizedLessonIndices: 16
+    allContentLegendarizedLessonIndices: 17
+    allContentLegendarizedLessonIndices: 18
+    allContentLegendarizedLessonIndices: 19
+    allContentLegendarizedLessonIndices: 20
+    allContentLegendarizedLessonIndices: 21
+    allContentLegendarizedLessonIndices: 22
+    allContentLegendarizedLessonIndices: 23
+    allContentLegendarizedLessonIndices: 24
+    allContentLegendarizedLessonIndices: 25
+    allContentLegendarizedLessonIndices: 26
+    allContentLegendarizedLessonIndices: 27
+    allContentLegendarizedLessonIndices: 28
+    allContentLegendarizedLessonIndices: 29
+    allContentLegendarizedLessonIndices: 30
+    allContentLegendarizedLessonIndices: 31
+    allContentLegendarizedLessonIndices: 32
+    allContentLegendarizedLessonIndices: 33
+    allContentLegendarizedLessonIndices: 72
+    allContentLegendarizedLessonIndices: 73
+    allContentLegendarizedLessonIndices: 74
+    allContentLegendarizedLessonIndices: 75
+    allContentLegendarizedLessonIndices: 76
+    allContentLegendarizedLessonIndices: 77
+    allContentLegendarizedLessonIndices: 78
+    allContentLegendarizedLessonIndices: 79
+    allContentLegendarizedLessonIndices: 80
+    allContentLegendarizedLessonIndices: 81
+    allContentLegendarizedLessonIndices: 94
+    allContentLegendarizedLessonIndices: 95
+    allContentLegendarizedLessonIndices: 96
+    allContentLegendarizedLessonIndices: 97
+    allContentLegendarizedLessonIndices: 98
+    allContentLegendarizedLessonIndices: 121
+    allContentLegendarizedLessonIndices: 122
+    allContentLegendarizedLessonIndices: 123
+    allContentLegendarizedLessonIndices: 124
+    allContentLegendarizedLessonIndices: 125
+    allContentLegendarizedLessonIndices: 126
+    allContentLegendarizedLessonIndices: 82
+    allContentLegendarizedLessonIndices: 83
+    allContentLegendarizedLessonIndices: 84
+    allContentLegendarizedLessonIndices: 43
+  }
+  stories_credits {
+  }
+  side_quest_progress {
+    key: 23
+    value {
+      stars_earned: 1
+    }
+  }
+  resurrect_review_node_credits {
+  }
+}
+post_course_credit_record {
+  last_recorded_daily_refresh_position {
+    expires_at {
+      seconds: 1795554000
+    }
+    daily_refresh_progress {
+      key: 0
+      value {
+        completed: true
+      }
+    }
+  }
+}
+placement_test_progress {
+  took_placement_test {
+    value: true
+  }
+}
+user_activity_metadata {
+  last_recorded_path_position {
+    section_index_optional {
+      value: 4
+    }
+    section_type: DAILY_REFRESH
+  }
+  last_recorded_tree_id: ""8b7896c449de594b34bef7c3db24f026""
+  last_lesson_session_tree_id: ""8b7896c449de594b34bef7c3db24f026""
+  last_updated {
+    seconds: 1795537487
+  }
+}
+"
+"tr<-en","2023-11-27T19:27:32Z","course_credit_record {
+  path_credits_since_last_lesson {
+    type: ""LEVEL_REVIEW""
+    timestamp {
+    }
+  }
+  lesson_credits {
+    lesson_credits_by_tree_id {
+      key: ""16972754d6d6650c064224de555d81e7""
+      value {
+      }
+    }
+  }
+  legendary_credits {
+    lessons {
+    }
+    practice {
+    }
+    stories {
+    }
+    crownLevelsLegendarizedByLessonIndex {
+    }
+    practiceIndicesLegendarizedByLessonIndex {
+    }
+  }
+  stories_credits {
+  }
+  resurrect_review_node_credits {
+  }
+}
+post_course_credit_record {
+}
+placement_test_progress {
+  took_placement_test {
+  }
+}
+user_activity_metadata {
+  last_recorded_path_position {
+    unit_index_optional {
+    }
+    section_index_optional {
+    }
+  }
+  last_recorded_tree_id: ""16972754d6d6650c064224de555d81e7""
+  last_updated {
+    seconds: 1701113252
+  }
+}
+"
